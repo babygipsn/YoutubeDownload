@@ -4,3 +4,4 @@ extension/icons/*.png
 *.zip
 .DS_Store
 Thumbs.db
+.claude/
