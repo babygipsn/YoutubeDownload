@@ -1,0 +1,74 @@
+{
+  "extName": {
+    "message": "YouTube Download Button"
+  },
+  "extDescription": {
+    "message": "Adds a download button to the YouTube action row. Choose container (mp4, mkv, mp3, ogg) and resolution."
+  },
+  "buttonLabel": {
+    "message": "Download"
+  },
+  "menuFormat": {
+    "message": "Format"
+  },
+  "menuQuality": {
+    "message": "Quality"
+  },
+  "menuStart": {
+    "message": "Download"
+  },
+  "menuCancel": {
+    "message": "Cancel"
+  },
+  "phasePreparing": {
+    "message": "Preparing…"
+  },
+  "phaseVideo": {
+    "message": "Video"
+  },
+  "phaseAudio": {
+    "message": "Audio"
+  },
+  "phaseMuxing": {
+    "message": "Muxing…"
+  },
+  "phaseEncoding": {
+    "message": "Encoding…"
+  },
+  "phaseSaving": {
+    "message": "Saving…"
+  },
+  "phaseDone": {
+    "message": "Saved to Downloads"
+  },
+  "estimatedSize": {
+    "message": "Estimated size"
+  },
+  "warnLarge": {
+    "message": "This job may exceed the browser's memory limit. Prefer mkv, which only copies streams."
+  },
+  "errNoData": {
+    "message": "Couldn't read this video's stream data. Reload the page and try again."
+  },
+  "errNotWatch": {
+    "message": "Open a video page first."
+  },
+  "errLive": {
+    "message": "Live streams aren't supported."
+  },
+  "errDrm": {
+    "message": "YouTube wants a signed-in session for this video, so it can't be downloaded."
+  },
+  "errUnavailable": {
+    "message": "This video isn't available for download."
+  },
+  "errNoStreams": {
+    "message": "YouTube served no direct stream URLs for this video."
+  },
+  "errNetwork": {
+    "message": "The download failed. Try again."
+  },
+  "errMemory": {
+    "message": "Ran out of memory. Try a lower resolution, or mkv, which copies streams without re-encoding."
+  }
+}

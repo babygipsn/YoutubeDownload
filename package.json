@@ -1,0 +1,15 @@
+{
+  "name": "youtube-download-button",
+  "version": "1.0.0",
+  "description": "Chromium MV3 extension that adds a native-looking download pill to the YouTube watch page action row.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "vendor": "node tools/fetch-vendor.mjs",
+    "icons": "node tools/make-icons.mjs",
+    "setup": "npm run vendor && npm run icons"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}

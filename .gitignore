@@ -1,0 +1,6 @@
+node_modules/
+extension/vendor/
+extension/icons/*.png
+*.zip
+.DS_Store
+Thumbs.db

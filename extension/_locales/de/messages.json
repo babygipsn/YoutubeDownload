@@ -1,0 +1,74 @@
+{
+  "extName": {
+    "message": "YouTube Download-Button"
+  },
+  "extDescription": {
+    "message": "Fügt der YouTube-Aktionsleiste einen Download-Button hinzu. Container (mp4, mkv, mp3, ogg) und Auflösung frei wählbar."
+  },
+  "buttonLabel": {
+    "message": "Download"
+  },
+  "menuFormat": {
+    "message": "Format"
+  },
+  "menuQuality": {
+    "message": "Qualität"
+  },
+  "menuStart": {
+    "message": "Herunterladen"
+  },
+  "menuCancel": {
+    "message": "Abbrechen"
+  },
+  "phasePreparing": {
+    "message": "Wird vorbereitet…"
+  },
+  "phaseVideo": {
+    "message": "Video"
+  },
+  "phaseAudio": {
+    "message": "Audio"
+  },
+  "phaseMuxing": {
+    "message": "Wird zusammengefügt…"
+  },
+  "phaseEncoding": {
+    "message": "Wird kodiert…"
+  },
+  "phaseSaving": {
+    "message": "Wird gespeichert…"
+  },
+  "phaseDone": {
+    "message": "In Downloads gespeichert"
+  },
+  "estimatedSize": {
+    "message": "Geschätzte Größe"
+  },
+  "warnLarge": {
+    "message": "Dieser Auftrag sprengt womöglich das Speicherlimit des Browsers. Nimm mkv – dabei werden die Spuren nur kopiert."
+  },
+  "errNoData": {
+    "message": "Die Streamdaten dieses Videos konnten nicht gelesen werden. Lade die Seite neu."
+  },
+  "errNotWatch": {
+    "message": "Öffne zuerst ein Video."
+  },
+  "errLive": {
+    "message": "Livestreams werden nicht unterstützt."
+  },
+  "errDrm": {
+    "message": "YouTube verlangt für dieses Video eine angemeldete Sitzung – ein Download ist nicht möglich."
+  },
+  "errUnavailable": {
+    "message": "Dieses Video steht nicht zum Download bereit."
+  },
+  "errNoStreams": {
+    "message": "YouTube hat für dieses Video keine direkten Stream-URLs geliefert."
+  },
+  "errNetwork": {
+    "message": "Der Download ist fehlgeschlagen. Versuch es noch einmal."
+  },
+  "errMemory": {
+    "message": "Der Arbeitsspeicher hat nicht gereicht. Nimm eine niedrigere Auflösung oder mkv – dabei wird nichts neu kodiert."
+  }
+}
